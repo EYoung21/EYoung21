@@ -30,11 +30,11 @@
   · updated weekly · free GitHub Pages
 </p>
 
-## GitHub Wrapped 2026
-
+<!-- GitHub Wrapped card: shows in December and January only.
+     eyoung21.github.io/wrapped/update.sh swaps in a blank image the rest of the year. -->
 <p align="center">
-  <a href="https://git-wrapped.com/2026/EYoung21">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=EYoung21&amp;theme=0" alt="EYoung21's GitHub Wrapped 2026" width="800" />
+  <a href="https://git-wrapped.com/profiles/EYoung21">
+    <img src="https://eyoung21.github.io/wrapped/card.png" alt="EYoung21's GitHub Wrapped" />
   </a>
 </p>
 
