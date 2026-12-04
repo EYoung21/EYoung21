@@ -1,10 +1,22 @@
-# Eli Young
+<h1 align="center">Hi 👋, I'm Eli Young</h1>
+<h3 align="center">A passionate SWE and researcher from the US</h3>
 
-I research how to teach and assess programming with AI. I graduated from Swarthmore College in 2026 with a B.A. in computer science, and I co-founded [AlgoArena](https://algoarena.net), a coding platform for practice, classes, and hiring.
+- 🔭 I spend most of my time on [AlgoArena](https://AlgoArena.net), building an engaging home for practicing and competing coding skills, CS education, and hiring assessments aligned with how engineers use AI in practice.
 
-- **Research:** four peer-reviewed papers on AI-assisted programming and computing education, with Michael Wehar and Andy Luu. [Papers and CV](https://eyoung21.github.io/)
-- **Building:** [AlgoArena](https://algoarena.net) in Next.js and TypeScript, and [Lock In Squad](https://lockinsquad.com), an app blocker for iPhone and Android in React Native with native Swift and Kotlin.
-- **Contact:** eliyoung4now@gmail.com | [Website](https://eyoung21.github.io/) | [LinkedIn](https://www.linkedin.com/in/eliyoung12/) | [Google Scholar](https://scholar.google.com/citations?user=oYML1nAAAAAJ)
+- 📄 I research how to teach and assess programming with AI, with four peer-reviewed papers so far alongside Michael Wehar and Andy Luu.
+
+- 📱 My first mobile app is out! It's in TS and React Native and helps users prevent distractions on their phones while trying to stay on task. Check it out on IOS and Android, download links at https://lockinsquad.com !!
+
+- 🌱 I’m currently learning **everything. the learning is omnipresent**
+
+- 👨‍💻 My CS portfolio [eyoung21.github.io](https://eyoung21.github.io/)
+
+- 📫 How to reach me **eliyoung4now@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/eliyoung12" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="eliyoung12" height="30" width="40" /></a>
+</p>
 
 ## GitHub Skyline
 
