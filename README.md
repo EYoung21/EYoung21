@@ -30,6 +30,14 @@
   · updated weekly · free GitHub Pages
 </p>
 
+## GitHub Wrapped 2026
+
+<p align="center">
+  <a href="https://git-wrapped.com/2026/EYoung21">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=EYoung21&amp;theme=0" alt="EYoung21's GitHub Wrapped 2026" width="800" />
+  </a>
+</p>
+
 <!--
 ## 📈 True GitHub Commit Graph
 
