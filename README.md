@@ -32,12 +32,16 @@
 
 <!-- GitHub Wrapped card: shows in December and January only.
      eyoung21.github.io/wrapped/update.sh swaps in a blank image the rest of the year. -->
+
+     <!
+
+<!--
 <p align="center">
   <a href="https://git-wrapped.com/profiles/EYoung21">
     <img src="https://eyoung21.github.io/wrapped/card.png" alt="EYoung21's GitHub Wrapped" />
   </a>
 </p>
-
+<!
 <!--
 ## 📈 True GitHub Commit Graph
 
