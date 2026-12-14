@@ -33,7 +33,7 @@
 <!-- GitHub Wrapped card: shows in December and January only.
      eyoung21.github.io/wrapped/update.sh swaps in a blank image the rest of the year. -->
 
-     <!
+     
 
 <!--
 <p align="center">
